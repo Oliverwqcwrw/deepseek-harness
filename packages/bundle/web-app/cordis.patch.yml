@@ -246,6 +246,11 @@
     - id: ui-message-feedback
       name: '@deepseek-ai/dsh-client-ui-message-feedback'
 
+    # Copy-session-info button in the session header action strip.
+    - id: ui-copy-session
+      name: '@deepseek-ai/dsh-client-ui-copy-session'
+      disabled: false
+
     # Model selection: the /model popupSelect + composer seat over session.models.
     - id: ui-model-selection
       name: '@deepseek-ai/dsh-client-ui-model-selection'
